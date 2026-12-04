@@ -46,7 +46,7 @@ const es = {
         "20 módulos funcionales (contratos, cobranza, flujo de caja, indexación por IPC, reportes): diseñé desde cero la arquitectura de un sistema de gestión administrativo-contable y lo llevé a producción. Hoy lo operan 15 personas entre asesores, administración y cobranza, sobre más de 200 contratos.",
         "De 3 segundos a 0,6 las consultas más pesadas del sistema, cinco veces más rápidas: las indexé a partir de la medición y no de la intuición.",
         "Dos bases en un solo producto: conecté el CRM existente (Sequelize, ~25 modelos) con el sistema nuevo (Drizzle ORM) mediante una arquitectura dual-DB con sincronización bidireccional automática, sin ventana de corte para el usuario.",
-        "Construí de punta a punta el módulo de trackeo de jornada: 14 endpoints y un registro inmutable append-only que nadie puede editar después del hecho, con permisos por rol.",
+        "Construí de punta a punta el módulo de trackeo de jornada: 15 endpoints y un registro inmutable append-only que nadie puede editar después del hecho, con permisos por rol.",
         "Equipo de 5 personas (2 devs, UX, QA, PM) del que soy referente técnico: definí los estándares de código, reviso los cambios y participo en las decisiones técnicas clave junto al tech lead.",
         "Arquitectura de microservicios en el ERP interno del grupo: un servicio Node/PostgreSQL por departamento, con notificaciones en tiempo real por WebSocket entre ellos.",
         "Resolví bugs críticos de integridad de datos, incluidas race conditions en la creación de registros concurrentes y en la sincronización entre los dos sistemas.",

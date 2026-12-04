@@ -63,7 +63,7 @@ const es = {
         "Cloudflare Pages",
       ],
       highlights: [
-        "Front en React + Vite + TypeScript con Tailwind, dentro de un monorepo que comparte los contratos de tipos entre el front y la API: registro e ingreso, el perfil del talento, la cola de validación, el ranking semanal, el espacio de empresa y un back office interno, entregados de punta a punta con todas sus pantallas.",
+        "Front en React + Vite + TypeScript con Tailwind, dentro de un monorepo que comparte los contratos de tipos entre el front y la API: registro e ingreso, el perfil del talento, la cola de validación, el ranking semanal, las suscripciones con Stripe Billing, el espacio de empresa y un back office interno, entregados de punta a punta con todas sus pantallas.",
         "Sistema de diseño propio: tokens nombrados por función en un único archivo, mobile-first y con criterios de accesibilidad. Cuando el cliente definió la identidad de marca, entró cambiando tokens: 52 literales de color colapsados en una sola variable.",
         "Pruebas de navegador con Playwright corriendo contra el build y no contra el servidor de desarrollo: layout a cuatro anchos, accesibilidad con axe sobre WCAG 2.2 AA y las reglas del sistema de diseño, cada una citando el CSS que la sostiene.",
         "Doy por buena una prueba solo después de romper a propósito lo que cuida y verla fallar: así aparecieron dos que pasaban sin probar nada.",
@@ -159,7 +159,7 @@ const en = {
     "2winGs International Group LLC": {
       stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "Playwright", "Cloudflare Pages"],
       highlights: [
-        "Front end in React + Vite + TypeScript with Tailwind, inside a monorepo that shares the type contracts between the front end and the API: sign-up and sign-in, the talent profile, the validation queue, the weekly ranking, the company space and an internal back office, all delivered end to end with their screens.",
+        "Front end in React + Vite + TypeScript with Tailwind, inside a monorepo that shares the type contracts between the front end and the API: sign-up and sign-in, the talent profile, the validation queue, the weekly ranking, subscriptions with Stripe Billing, the company space and an internal back office, all delivered end to end with their screens.",
         "Own design system: tokens named by function in a single file, mobile-first and with accessibility criteria. When the client defined the brand identity, it went in by changing tokens: 52 colour literals collapsed into a single variable.",
         "Browser tests with Playwright running against the build rather than the dev server: layout at four widths, accessibility with axe against WCAG 2.2 AA, and the design-system rules, each one citing the CSS that holds it up.",
         "I only trust a test after breaking on purpose what it guards and watching it fail: that is how two tests that passed without proving anything showed up.",
