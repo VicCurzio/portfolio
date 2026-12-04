@@ -76,11 +76,11 @@ export const experienceText: Record<Company, JobText> = {
   },
   "Cicaré": {
     role: "Full-Stack Developer (Freelance)",
-    period: "Mar 2025 — Aug 2025",
+    period: "Mar 2025 — Present",
     location: "Saladillo, Argentina",
     highlights: [
       "Design and implementation of a scalable architecture with authentication and permission management for a platform holding confidential information.",
-      "End-to-end full stack: persistence on Supabase, endpoints and administrative approval flows.",
+      "End-to-end full stack: persistence on PostgreSQL with Drizzle, endpoints and administrative approval flows.",
       "Hierarchical content structure with advanced, customisable search filters.",
       "Automation of key notifications and interface work for faster navigation.",
     ],

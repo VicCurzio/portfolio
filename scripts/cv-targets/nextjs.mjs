@@ -88,7 +88,7 @@ const es = {
 
     "Cicaré": {
       highlights: [
-        "Full-stack de punta a punta sobre Next.js y Supabase: persistencia, endpoints y flujos de aprobación administrativa.",
+        "Full-stack de punta a punta sobre Next.js, PostgreSQL y Drizzle: persistencia, endpoints y flujos de aprobación administrativa.",
         "Arquitectura escalable con autenticación y gestión de permisos para una plataforma con información confidencial.",
         "Estructura jerárquica de contenidos con filtros de búsqueda avanzados y personalizables, y automatización de las notificaciones clave.",
       ],

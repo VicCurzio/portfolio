@@ -106,12 +106,12 @@ export const experience = [
   {
     company: "Cicaré",
     role: "Desarrollador Full-Stack (Freelance)",
-    period: "Mar 2025 — Ago 2025",
+    period: "Mar 2025 — Actualidad",
     location: "Saladillo, Argentina",
-    stack: ["Next.js", "Node.js", "PostgreSQL", "Supabase", "Tailwind CSS"],
+    stack: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "Drizzle", "Cloudflare R2", "Docker", "Tailwind CSS"],
     highlights: [
       "Diseño e implementación de una arquitectura escalable con autenticación y gestión de permisos para una plataforma con información confidencial.",
-      "Full stack end-to-end: persistencia en Supabase, endpoints y flujos de aprobación administrativa.",
+      "Full stack end-to-end: persistencia en PostgreSQL con Drizzle, endpoints y flujos de aprobación administrativa.",
       "Estructura jerárquica de contenidos con filtros de búsqueda avanzados y personalizables.",
       "Automatización de notificaciones clave y mejoras de interfaz para una navegación más eficiente.",
     ],

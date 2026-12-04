@@ -216,7 +216,7 @@ export const repoDescriptions: Record<RepoName, string> = {
   OfiJobs:
     "Services marketplace with Spring Boot and React. I took part as a contributor in a team of several developers; the project never got past the idea stage.",
   Cicaré:
-    "Technical documentation portal for helicopters with Next.js and Supabase: permissions over sensitive data, hierarchical content and approval flows. I built it end to end as a freelancer; it was on hold and started moving again in 2026. With the same client a second system began, for stock of parts and assemblies at the plant (React + Express + SQLite), in development today.",
+    "Technical documentation portal for helicopters with Next.js, PostgreSQL and Drizzle: permissions over sensitive data, hierarchical content and approval flows. I built it end to end as a freelancer; it was on hold and started moving again in 2026. With the same client a second system began, for stock of parts and assemblies at the plant (React + Express + SQLite), in development today.",
   "Bot de WhatsApp":
     "Python desktop tool to send a WhatsApp message to a list of contacts loaded from an Excel file, with a graphical interface and a command-line version to run it unattended. It normalises the numbers to international format and spaces the messages with random pauses of 25 to 40 seconds so WhatsApp Web is not flooded. The repository changelog is the single source of the version and of the news the app shows when it opens.",
   "Dashboard Financiero":

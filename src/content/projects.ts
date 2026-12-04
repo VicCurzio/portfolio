@@ -319,7 +319,7 @@ export const otherRepos = [
     role: "Freelance",
     status: "Retomado en 2026",
     description:
-      "Portal de documentación técnica de helicópteros con Next.js y Supabase: permisos sobre datos sensibles, contenidos jerárquicos y flujos de aprobación. Lo desarrollé de punta a punta como freelance; estuvo frenado y volvió a moverse en 2026. Con el mismo cliente arrancó un segundo sistema, de stock de partes y conjuntos para la planta (React + Express + SQLite), hoy en desarrollo.",
+      "Portal de documentación técnica de helicópteros con Next.js, PostgreSQL y Drizzle: permisos sobre datos sensibles, contenidos jerárquicos y flujos de aprobación. Lo desarrollé de punta a punta como freelance; estuvo frenado y volvió a moverse en 2026. Con el mismo cliente arrancó un segundo sistema, de stock de partes y conjuntos para la planta (React + Express + SQLite), hoy en desarrollo.",
   },
   {
     name: "Bot de WhatsApp",
