@@ -18,7 +18,7 @@
 const es = {
   profile: {
     title: "Desarrollador Full-Stack",
-    subtitle: "Node.js · Python · Microservicios e integridad de datos",
+    subtitle: "Node.js · Microservicios e integridad de datos",
     tagline:
       "Tres años construyendo la lógica de servidor de productos en producción: APIs REST, microservicios y modelos de datos relacionales, con foco en la integridad y en el rendimiento de las consultas. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero el esquema y la API de un sistema de gestión administrativo-contable y lo llevé a producción conectado a un CRM existente; hoy trabajo ahí sobre microservicios Node/PostgreSQL. En paralelo, líder técnico de 2winGs, una plataforma B2B que construyo de punta a punta con NestJS y PostgreSQL. Trabajo con la especificación escrita antes del código, pruebas automatizadas por funcionalidad y agentes de codificación como parte del flujo diario.",
   },
@@ -72,8 +72,7 @@ const es = {
         "Flujo de trabajo asistido por agentes de codificación: la especificación vive en el repositorio como fuente de verdad, con validaciones automáticas propias que obligan a cumplir los estándares del repo en cada escritura.",
         "Seguridad: archivos privados con URLs firmadas de vida corta, e identificador de operación en toda escritura para que un reintento no duplique el efecto.",
         "Reglas de privacidad impuestas en la capa de datos y no en la interfaz: una empresa accede al perfil completo solo de quien se postuló a su oferta.",
-        "Infraestructura y despliegue automático: API y worker en producción bajo PM2, panel en Cloudflare Pages y el build siempre fuera de la máquina de producción.",
-        "Despliegue automatizado en GitHub Actions: compila fuera del servidor, copia el artefacto por SSH, corre las migraciones y recién después reinicia, con nginx de reverse proxy delante de la API y dos entornos separados con HTTPS. La base se copia a diario hacia otro proveedor, y la copia se restauró contra una base descartable para comprobar que sirve.",
+        "Infraestructura y despliegue automatizado en GitHub Actions: API y worker en producción bajo PM2 y panel en Cloudflare Pages. El flujo compila fuera del servidor, copia el artefacto por SSH, corre las migraciones y recién después reinicia, con nginx de reverse proxy delante de la API y dos entornos separados con HTTPS. La base se copia a diario hacia otro proveedor, y la copia se restauró contra una base descartable para comprobar que sirve.",
         "Interlocutor técnico del cliente: ordené tres documentos de producto que se contradecían entre sí en una jerarquía de fuentes de verdad, que el cliente adoptó como criterio de decisión.",
       ],
     },
@@ -107,7 +106,7 @@ const es = {
   skillGroups: [
     {
       title: "Back-end",
-      items: ["Node.js", "TypeScript", "Express.js", "NestJS", "Fastify", "Python", "Ruby on Rails"],
+      items: ["Node.js", "TypeScript", "Express.js", "NestJS", "Fastify", "Socket.io", "BullMQ", "Python", "Ruby on Rails"],
     },
     {
       title: "Bases de datos",
@@ -115,13 +114,13 @@ const es = {
     },
     {
       title: "Arquitectura",
-      items: ["Microservicios", "APIs REST", "CI/CD", "Dual-DB", "RBAC", "Integridad de datos", "Clean Code"],
+      items: ["Microservicios", "APIs REST", "Dual-DB", "RBAC", "Integridad de datos", "Clean Code"],
     },
     {
       title: "Calidad",
       items: ["Vitest", "Playwright", "TDD", "Pruebas automatizadas", "Code review", "Documentación en el repo"],
     },
-    { title: "Infraestructura", items: ["Docker", "PM2", "CI/CD", "Vercel", "Cloudflare Pages", "Amazon S3"] },
+    { title: "Infraestructura", items: ["Docker", "PM2", "CI/CD", "GitHub Actions", "nginx", "Vercel", "Cloudflare Pages", "Amazon S3"] },
     { title: "Front-end", items: ["React", "Next.js", "Tailwind CSS", "Material UI"] },
     { title: "Herramientas", items: ["Git", "GitLab", "GitHub", "Trello", "Pull requests", "Claude Code", "Postman", "DBeaver"] },
   ],
