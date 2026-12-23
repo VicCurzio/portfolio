@@ -28,6 +28,7 @@ cuenta de qué se tocó y cuándo. Se cierra una versión con `npm run release`.
 ### Arreglado
 
 - La página en inglés decía que su CV estaba en español.
+- La página en inglés se declaraba en español ante el navegador, que podía ofrecer traducirla.
 - Felanix figuraba como empleo en Experiencia y como pasantía en Proyectos: fue un empleo.
 - El README y la tarjeta del portfolio decían "seis CV", y son más.
 

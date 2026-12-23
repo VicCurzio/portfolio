@@ -9,9 +9,9 @@ import "./globals.css";
 // App Router no puede pasar de una raiz a otra sin volver a cargar. Con una sola
 // raiz el cambio es una transicion de cliente: no se recarga nada.
 //
-// A cambio, el `lang` del <html> dice "es" tambien en la pagina en ingles. Lo
-// compensa el contenedor de esa pagina, que declara `lang="en"` para todo lo que
-// cuelga de el: un lector de pantalla elige bien la voz y el buscador ve el
+// A cambio, el HTML de la pagina en ingles sale con `lang="es"` en el <html>.
+// HtmlLang lo corrige en el navegador y, sin JavaScript, lo compensa el
+// contenedor de esa pagina, que declara `lang="en"` para todo lo que cuelga de el: un lector de pantalla elige bien la voz y el buscador ve el
 // idioma del bloque. Los `hreflang` de la metadata siguen declarando las dos
 // versiones.
 export const metadata = buildMetadata("es");

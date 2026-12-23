@@ -121,8 +121,8 @@ alguien avisa que carga lento.
   una tabla indexada por lo que no cambia de idioma (la empresa, el nombre del
   proyecto). Un dato sin traducir no compila.
 - **Una sola raíz para los dos idiomas.** Cambiar de idioma no recarga la página.
-  El costo es que el `<html>` declara español también en `/en`; lo compensa el
-  contenedor de esa página, que declara inglés.
+  El costo es que el HTML de `/en` sale declarando español: se corrige en el
+  navegador y, sin JavaScript, lo compensa el contenedor, que declara inglés.
 - **Todo lo generado, sin dependencias nuevas.** Los PDF y la imagen los saca
   Chrome sin ventana; el favicon se arma a mano con `zlib`, que viene con Node.
 - **Datos estructurados (`schema.org/Person`)** en cada idioma: le dicen al
