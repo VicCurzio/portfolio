@@ -10,6 +10,9 @@ cuenta de qué se tocó y cuándo. Se cierra una versión con `npm run release`.
 
 ## [Sin publicar]
 
+
+## [1.2.0] - 2026-12-23
+
 ### Agregado
 
 - Botón "Ver proyectos" en la portada. En el celular la barra no muestra las secciones y no había forma de saltar a ellos.
