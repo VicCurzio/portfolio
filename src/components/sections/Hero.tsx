@@ -46,6 +46,11 @@ export function Hero({ lang }: { lang: Lang }) {
               >
                 {t.cv}
               </a>
+              {/* En pantallas chicas la barra no muestra las secciones: este es
+                  el unico salto directo a los proyectos. */}
+              <a href="#proyectos" className="r-btn r-btn--ghost">
+                {t.projects}
+              </a>
               <a
                 href={profile.github}
                 target="_blank"

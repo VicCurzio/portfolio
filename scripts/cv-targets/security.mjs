@@ -7,7 +7,7 @@
 // Solo declara lo que cambia respecto de src/content/portfolio.ts: contacto,
 // formacion y fechas salen del mismo contenido que el sitio. Los `highlights`
 // no son nuevos: son los controles que ya estan construidos y verificados en
-// 2winGs y en Grupo DELSUD, contados desde el angulo de seguridad.
+// Dovvy y en Grupo DELSUD, contados desde el angulo de seguridad.
 //
 // Solo en espanol: la busqueda es para LATAM y se aplica en espanol. Si hace
 // falta el ingles, usar el CV general (`npm run cv -- en`).
@@ -51,7 +51,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "NestJS",
@@ -82,7 +82,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Construí desde cero una plataforma SaaS multi-tenant con aislamiento de datos por cliente y control de acceso por roles, extendiendo el modelo relacional a más de 24 tablas. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+        "Desarrollé en equipo una plataforma SaaS multi-tenant con aislamiento de datos por cliente y control de acceso por roles, extendiendo el modelo relacional a más de 24 tablas. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
         "Integraciones autenticadas con servicios externos: SDK de Mercado Pago y API de Google Calendar por OAuth 2.0, con manejo de credenciales y renovación de permisos.",
         "Tareas programadas (cron jobs) para notificaciones y recordatorios automáticos.",
         "Despliegue continuo: configuración y gestión autónoma de los entornos productivos.",

@@ -58,7 +58,7 @@
 
   <section>
     <h2>Resumen</h2>
-    <p class="summary">Foco en arquitectura de software e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable, lo conecté con un CRM existente mediante una arquitectura dual-DB y lo llevé a producción. En paralelo, líder técnico de 2winGs, una plataforma B2B de talento que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.</p>
+    <p class="summary">Foco en arquitectura de software e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable, lo conecté con un CRM existente mediante una arquitectura dual-DB y lo llevé a producción. En paralelo, líder técnico de Dovvy, una plataforma B2B de talento que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.</p>
   </section>
 
   <section>
@@ -74,7 +74,7 @@
       </article>
       <article class="job">
         <header>
-          <h3>Desarrollador Full-Stack y Líder Técnico (Freelance)<span class="at"> — </span>2winGs International Group LLC</h3>
+          <h3>Desarrollador Full-Stack y Líder Técnico (Freelance)<span class="at"> — </span>Dovvy</h3>
           <p class="meta">Ago 2026 — Actualidad<span class="sep">·</span>Remoto</p>
         </header>
         <ul><li>Diseñé la arquitectura y el orden de construcción de una red profesional B2B de talento creativo, del modelo de datos al contrato de la API, y la entregué de punta a punta: registro e ingreso con verificación de correo y recuperación de contraseña; el perfil del talento; un flujo de validación con cola de revisión, niveles y avisos por correo; reputación y XP con índice propio, ranking semanal y logros, configurables en base de datos; suscripciones con Stripe Billing; y un espacio donde las empresas publican retos.</li><li>Back office para el equipo interno, desplegado detrás de Cloudflare Access: autentica con la identidad que firma Access y no tiene formulario de login propio.</li><li>Infraestructura y despliegue automático: panel en Cloudflare Pages y API en un servidor propio bajo PM2 detrás de nginx, con un pipeline en GitHub Actions que compila fuera del servidor, copia el artefacto por SSH, corre las migraciones y recién después reinicia. Staging se publica solo y producción se pide: el último paso de un release lo da una persona, por diseño. La base se copia a diario hacia otro proveedor, sellada contra una clave pública, y la copia se restauró contra una base descartable para comprobar que sirve.</li><li>Dos auditorías de seguridad completas con todos los hallazgos cerrados y verificados en vivo: límite de intentos en Redis, política de contenido y cabeceras en los dos fronts, SSH endurecido a solo claves y autenticación de correo (SPF, DKIM y DMARC) verificada en producción. La privacidad se impone en la capa de datos, no en la interfaz.</li><li>End-to-end en Playwright contra el build como suite principal, con piso de cobertura exigido en cada workspace dentro del gate, un linter de capas propio que rompe el build cuando un módulo cruza su frontera, y la etiqueta WCAG 2.2 AA en las suites de accesibilidad.</li><li>Sistema de diseño del front: tokens nombrados por función en un único archivo, mobile-first. Cuando el cliente definió la identidad de marca, entró cambiando tokens: 52 literales de color colapsados en una sola variable.</li></ul>
@@ -85,7 +85,7 @@
           <h3>Desarrollador Full-Stack<span class="at"> — </span>Cognitive Link — Consulting &amp; IT Solutions</h3>
           <p class="meta">Mar 2025 — May 2026<span class="sep">·</span>La Plata, Argentina</p>
         </header>
-        <ul><li>Construí desde cero una plataforma SaaS multi-tenant (comercial y clínica), extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.</li><li>Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.</li><li>Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios a los usuarios.</li><li>Despliegue continuo: configuración y gestión autónoma de los entornos productivos en Vercel.</li></ul>
+        <ul><li>Desarrollé en equipo una plataforma SaaS multi-tenant (comercial y clínica), extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.</li><li>Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.</li><li>Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios a los usuarios.</li><li>Despliegue continuo: configuración y gestión autónoma de los entornos productivos en Vercel.</li></ul>
         <p class="stack"><strong>Stack:</strong> Next.js 14 · Node.js · TypeScript · PostgreSQL · Supabase · Tailwind CSS</p>
       </article>
       <article class="job">

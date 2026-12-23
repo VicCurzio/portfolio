@@ -22,6 +22,32 @@ export type Project = {
 };
 
 export const projects = [
+  // El primero es el que aparece abierto: tiene que ser uno que se pueda probar.
+  {
+    name: "CV Match",
+    image: "/projects/cv-match.webp",
+    kind: "product",
+    period: "2026 · Online",
+    summary:
+      "Herramienta web para armar, adaptar y descargar un CV según el mercado al que se postula (Argentina o afuera) y según quién lo va a leer: una persona o un filtro automático de postulaciones.",
+    did: [
+      "Editor por secciones con vista previa en vivo, plantillas y descarga en PDF.",
+      "Perfil de mercado y modo para filtros automáticos (ATS): cada combinación cambia qué se pide, qué se oculta y qué plantillas se permiten, por ejemplo la foto.",
+      "Diagnóstico por reglas que marca lo flojo del CV y lo compara contra un aviso pegado, sin inventar un puntaje que no existe.",
+      "Importación de un CV existente desde PDF o Word, versiones por postulación sobre un CV base y carta de presentación.",
+    ],
+    how: [
+      "Todo corre en el navegador, sin servidor ni base de datos: el CV lleva datos personales y nunca sale de la máquina del usuario.",
+      "El PDF se genera con react-pdf como texto real y no como imagen, para que un filtro automático lo pueda leer.",
+      "Los datos se validan con zod; el dominio está cubierto por más de 300 tests con Vitest, y las pruebas de punta a punta con Playwright frenan la publicación si fallan.",
+      "Cada versión por postulación es una capa sobre el CV base: hereda los hechos y solo cambia cómo se cuentan.",
+    ],
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "react-pdf", "zod", "Vitest"],
+    links: [
+      { label: "Ver demo", url: "https://viccurzio.github.io/cv-match/" },
+      { label: "Código", url: "https://github.com/VicCurzio/cv-match" },
+    ],
+  },
   {
     name: "Desarrollos Del Sud",
     image: "/projects/desarrollos-del-sud.webp",
@@ -59,12 +85,12 @@ export const projects = [
     repoNote: "Repositorios privados (GitLab self-hosted del cliente)",
   },
   {
-    name: "2winGs",
-    image: "/projects/2wings.webp",
+    name: "Dovvy",
+    image: "/projects/dovvy.webp",
     kind: "freelance",
-    period: "2026 — En desarrollo",
+    period: "2026 · En producción",
     summary:
-      "Red profesional B2B de talento creativo para 2winGs International Group LLC: un perfil vivo con reputación medible, niveles y oportunidades curadas. Entro como desarrollador y líder técnico.",
+      "Red profesional B2B de talento creativo: un perfil vivo con reputación medible, niveles y oportunidades curadas. Entro como desarrollador y líder técnico.",
     did: [
       "Diseño de la arquitectura y del orden de construcción del sistema, del modelo de datos al contrato de la API.",
       "Terminado de punta a punta, con sus pantallas: registro e ingreso con verificación de correo y recuperación de contraseña; el perfil del talento con habilidades, links, experiencia y CV; la validación del talento con cola de revisión, niveles y avisos por correo; el ranking semanal; las suscripciones con Stripe Billing; el espacio donde las empresas publican retos; y un back office para el equipo interno, detrás de Cloudflare Access y sin formulario de login propio.",
@@ -107,6 +133,7 @@ export const projects = [
       "GitHub Actions",
       "Playwright",
     ],
+    links: [{ label: "Ver sitio", url: "https://dovvy.app/" }],
     repoNote: "Repositorio privado del cliente",
   },
   {
@@ -139,31 +166,6 @@ export const projects = [
       "Mercado Pago",
     ],
     repoNote: "Repositorio privado",
-  },
-  {
-    name: "CV Match",
-    image: "/projects/cv-match.webp",
-    kind: "product",
-    period: "2026 · Online",
-    summary:
-      "Herramienta web para armar, adaptar y descargar un CV según el mercado al que se postula (Argentina o afuera) y según quién lo va a leer: una persona o un filtro automático de postulaciones.",
-    did: [
-      "Editor por secciones con vista previa en vivo, plantillas y descarga en PDF.",
-      "Perfil de mercado y modo para filtros automáticos (ATS): cada combinación cambia qué se pide, qué se oculta y qué plantillas se permiten, por ejemplo la foto.",
-      "Diagnóstico por reglas que marca lo flojo del CV y lo compara contra un aviso pegado, sin inventar un puntaje que no existe.",
-      "Importación de un CV existente desde PDF o Word, versiones por postulación sobre un CV base y carta de presentación.",
-    ],
-    how: [
-      "Todo corre en el navegador, sin servidor ni base de datos: el CV lleva datos personales y nunca sale de la máquina del usuario.",
-      "El PDF se genera con react-pdf como texto real y no como imagen, para que un filtro automático lo pueda leer.",
-      "Los datos se validan con zod; el dominio está cubierto por más de 300 tests con Vitest, y las pruebas de punta a punta con Playwright frenan la publicación si fallan.",
-      "Cada versión por postulación es una capa sobre el CV base: hereda los hechos y solo cambia cómo se cuentan.",
-    ],
-    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "react-pdf", "zod", "Vitest"],
-    links: [
-      { label: "Ver demo", url: "https://viccurzio.github.io/cv-match/" },
-      { label: "Código", url: "https://github.com/VicCurzio/cv-match" },
-    ],
   },
   {
     name: "Musik",
@@ -253,7 +255,7 @@ export const projects = [
     did: [
       "Diseño y desarrollo completo: intro animada, selección de proyectos con cuadro de diálogo y pixel art propio.",
       "Dos idiomas y tema claro y oscuro, con el contraste de texto medido en los dos.",
-      "Contenido separado del código: el sitio, los seis CV en PDF y la imagen para compartir salen de los mismos datos.",
+      "Contenido separado del código: el sitio, los CV en PDF y la imagen para compartir salen de los mismos datos.",
     ],
     how: [
       "Next.js con App Router y salida estática, publicada en GitHub Pages después de pasar lint y chequeo de tipos.",
@@ -304,14 +306,7 @@ export const otherRepos = [
     role: "Colaborador",
     status: "Repositorio de la empresa",
     description:
-      "App Ruby on Rails de gestión de obras de Felanix Construcciones. Trabajé como colaborador dentro del equipo durante la pasantía, sumando lógica de negocio y automatizaciones sobre un código base ya existente.",
-  },
-  {
-    name: "OfiJobs",
-    role: "Colaborador",
-    status: "Quedó en ideación",
-    description:
-      "Marketplace de servicios con Spring Boot y React. Participé como colaborador en un equipo de varios desarrolladores; el proyecto no pasó de la etapa de ideación.",
+      "App Ruby on Rails de gestión de obras de Felanix Construcciones. Trabajé como colaborador dentro del equipo, sumando lógica de negocio y automatizaciones sobre un código base ya existente.",
   },
   {
     name: "Cicaré",

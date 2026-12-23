@@ -31,8 +31,8 @@ export function Nav({ brand, links, linkedin, replayIntro, theme, lang }: NavPro
           ))}
         </ul>
         <div className="r-nav__side">
-          {/* La intro corre sola una vez por sesion; despues queda este boton
-              para volver a verla sin recargar. */}
+          {/* Al cargar corre solo el titulo de la intro; este boton muestra
+              la version completa. */}
           <button
             type="button"
             className="intro-replay r-nav__extra"

@@ -6,9 +6,9 @@ export const profile = {
   // `intro` es lo que dice el inicio del sitio: dos frases. `tagline` es el
   // resumen completo y lo usa el CV.
   intro:
-    "Arquitectura de software e integridad de datos. Llevé a producción un sistema de gestión en Grupo DELSUD y hoy soy líder técnico de 2winGs.",
+    "Arquitectura de software e integridad de datos. Llevé a producción un sistema de gestión en Grupo DELSUD y hoy soy líder técnico de Dovvy.",
   tagline:
-    "Foco en arquitectura de software e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable, lo conecté con un CRM existente mediante una arquitectura dual-DB y lo llevé a producción. En paralelo, líder técnico de 2winGs, una plataforma B2B de talento que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.",
+    "Foco en arquitectura de software e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable, lo conecté con un CRM existente mediante una arquitectura dual-DB y lo llevé a producción. En paralelo, líder técnico de Dovvy, una plataforma B2B de talento que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.",
   location: "La Plata, Argentina",
   email: "victor.curzio@hotmail.com",
   phone: "+54 221 542 4585",
@@ -58,7 +58,7 @@ export const experience = [
     ],
   },
   {
-    company: "2winGs International Group LLC",
+    company: "Dovvy",
     role: "Desarrollador Full-Stack y Líder Técnico (Freelance)",
     period: "Ago 2026 — Actualidad",
     location: "Remoto",
@@ -97,7 +97,7 @@ export const experience = [
     location: "La Plata, Argentina",
     stack: ["Next.js 14", "Node.js", "TypeScript", "PostgreSQL", "Supabase", "Tailwind CSS"],
     highlights: [
-      "Construí desde cero una plataforma SaaS multi-tenant (comercial y clínica), extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+      "Desarrollé en equipo una plataforma SaaS multi-tenant (comercial y clínica), extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
       "Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.",
       "Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios a los usuarios.",
       "Despliegue continuo: configuración y gestión autónoma de los entornos productivos en Vercel.",

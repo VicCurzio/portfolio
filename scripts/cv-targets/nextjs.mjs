@@ -20,7 +20,7 @@ const es = {
     title: "Desarrollador Full-Stack",
     subtitle: "Next.js · TypeScript · PostgreSQL",
     tagline:
-      "Tres años construyendo productos de punta a punta con Next.js, TypeScript y PostgreSQL. Levanté dos plataformas sobre Next.js y Supabase: un SaaS multi-tenant con aislamiento de datos por cliente y control de acceso por roles, y un portal con permisos y flujos de aprobación sobre información confidencial. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción. En paralelo, líder técnico de 2winGs, una plataforma B2B que construyo entera —arquitectura, infraestructura, seguridad y diseño— trabajando en remoto y como interlocutor técnico del cliente.",
+      "Tres años construyendo productos de punta a punta con Next.js, TypeScript y PostgreSQL. Desarrollé dos plataformas sobre Next.js: en equipo, un SaaS multi-tenant con aislamiento de datos por cliente y control de acceso por roles, y un portal con permisos y flujos de aprobación sobre información confidencial. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción. En paralelo, líder técnico de Dovvy, una plataforma B2B que construyo entera —arquitectura, infraestructura, seguridad y diseño— trabajando en remoto y como interlocutor técnico del cliente.",
   },
 
   // Reemplazos por empresa. Lo no declarado queda como en el CV general.
@@ -51,7 +51,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "React",
@@ -79,7 +79,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Construí desde cero una plataforma SaaS multi-tenant con Next.js 14, TypeScript y Supabase, extendiendo el modelo relacional a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+        "Desarrollé en equipo una plataforma SaaS multi-tenant con Next.js 14, TypeScript y Supabase, extendiendo el modelo relacional a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
         "Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.",
         "Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios a los usuarios.",
         "Despliegue continuo: configuración y gestión autónoma de los entornos productivos en Vercel.",

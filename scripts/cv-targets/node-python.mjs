@@ -20,7 +20,7 @@ const es = {
     title: "Desarrollador Full-Stack",
     subtitle: "Node.js · Microservicios e integridad de datos",
     tagline:
-      "Tres años construyendo la lógica de servidor de productos en producción: APIs REST, microservicios y modelos de datos relacionales, con foco en la integridad y en el rendimiento de las consultas. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero el esquema y la API de un sistema de gestión administrativo-contable y lo llevé a producción conectado a un CRM existente; hoy trabajo ahí sobre microservicios Node/PostgreSQL. En paralelo, líder técnico de 2winGs, una plataforma B2B que construyo de punta a punta con NestJS y PostgreSQL. Trabajo con la especificación escrita antes del código, pruebas automatizadas por funcionalidad y agentes de codificación como parte del flujo diario.",
+      "Tres años construyendo la lógica de servidor de productos en producción: APIs REST, microservicios y modelos de datos relacionales, con foco en la integridad y en el rendimiento de las consultas. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero el esquema y la API de un sistema de gestión administrativo-contable y lo llevé a producción conectado a un CRM existente; hoy trabajo ahí sobre microservicios Node/PostgreSQL. En paralelo, líder técnico de Dovvy, una plataforma B2B que construyo de punta a punta con NestJS y PostgreSQL. Trabajo con la especificación escrita antes del código, pruebas automatizadas por funcionalidad y agentes de codificación como parte del flujo diario.",
   },
 
   // Reemplazos por empresa. Lo no declarado queda como en el CV general.
@@ -52,7 +52,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "NestJS",
@@ -79,7 +79,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Construí desde cero una plataforma SaaS multi-tenant, extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+        "Desarrollé en equipo una plataforma SaaS multi-tenant, extendiendo el modelo relacional base a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
         "Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.",
         "Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios a los usuarios.",
         "Despliegue continuo: configuración y gestión autónoma de los entornos productivos.",

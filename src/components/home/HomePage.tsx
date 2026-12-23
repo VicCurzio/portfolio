@@ -43,8 +43,8 @@ export function HomePage({ lang }: { lang: Lang }) {
       />
       <main>
         <Hero lang={lang} />
-        <ExperienceSection lang={lang} />
         <ProjectsSection lang={lang} />
+        <ExperienceSection lang={lang} />
         <SkillsSection lang={lang} />
         <FormacionSection lang={lang} />
         <ContactFooter lang={lang} />

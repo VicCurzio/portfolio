@@ -48,7 +48,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "React",
         "Vite",
@@ -75,7 +75,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Construí desde cero una plataforma SaaS multi-tenant (comercial y clínica) con Next.js 14, TypeScript y Tailwind CSS, con aislamiento de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+        "Desarrollé en equipo una plataforma SaaS multi-tenant (comercial y clínica) con Next.js 14, TypeScript y Tailwind CSS, con aislamiento de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
         "Integraciones de cara al usuario: SDK de Mercado Pago para los pagos y API de Google Calendar (OAuth 2.0) para la gestión automática de turnos.",
         "Tareas programadas para el envío automático de notificaciones y recordatorios, y despliegue continuo en Vercel gestionado de forma autónoma.",
       ],
@@ -156,7 +156,7 @@ const en = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "Playwright", "Cloudflare Pages"],
       highlights: [
         "Front end in React + Vite + TypeScript with Tailwind, inside a monorepo that shares the type contracts between the front end and the API: sign-up and sign-in, the talent profile, the validation queue, the weekly ranking, subscriptions with Stripe Billing, the company space and an internal back office, all delivered end to end with their screens.",
@@ -171,7 +171,7 @@ const en = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Built a multi-tenant SaaS platform from scratch (retail and clinical) with Next.js 14, TypeScript and Tailwind CSS, with per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
+        "Developed, as part of a team, a multi-tenant SaaS platform (retail and clinical) with Next.js 14, TypeScript and Tailwind CSS, with per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
         "User-facing integrations: the Mercado Pago SDK for payments and the Google Calendar API (OAuth 2.0) for automatic appointment handling.",
         "Scheduled jobs for automatic notifications and reminders, and continuous deployment on Vercel managed autonomously.",
       ],

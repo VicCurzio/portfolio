@@ -1,0 +1,15 @@
+{
+  "ci": {
+    "assert": {
+      "aggregationMethod": "median",
+      "assertions": {
+        "categories:accessibility": ["error", { "minScore": 0.95 }],
+        "first-contentful-paint": ["error", { "maxNumericValue": 2000 }],
+        "largest-contentful-paint": ["error", { "maxNumericValue": 2500 }],
+        "total-blocking-time": ["error", { "maxNumericValue": 600 }],
+        "resource-summary:script:size": ["error", { "maxNumericValue": 179200 }],
+        "resource-summary:total:size": ["error", { "maxNumericValue": 819200 }]
+      }
+    }
+  }
+}

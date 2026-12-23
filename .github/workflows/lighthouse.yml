@@ -21,6 +21,10 @@
 # armazon de Next ocupan la mayor parte, y los tres componentes interactivos
 # (barra, intro y grilla de proyectos) dejan el total cerca de 154 KiB. Los 175
 # dan margen para que no salte por ruido y avisen si entra una libreria pesada.
+#
+# La accesibilidad tiene un piso de 95 sobre 100. Presupuesto y piso van juntos
+# en lighthouserc.json porque la herramienta no acepta un archivo de presupuesto
+# y reglas de puntaje en la misma corrida. Los tamanios estan en bytes.
 name: Lighthouse
 
 on:
@@ -46,7 +50,9 @@ jobs:
       - name: Lighthouse
         uses: treosh/lighthouse-ci-action@v12
         with:
-          urls: https://viccurzio.github.io/portfolio/
+          urls: |
+            https://viccurzio.github.io/portfolio/
+            https://viccurzio.github.io/portfolio/en/
           # Tres corridas y se queda con la mediana.
           #
           # El 2026-10-01 esta medicion fallo con el sitio sano: el runner
@@ -60,4 +66,4 @@ jobs:
           runs: 3
           uploadArtifacts: true
           temporaryPublicStorage: true
-          budgetPath: .github/lighthouse-budget.json
+          configPath: .github/lighthouserc.json

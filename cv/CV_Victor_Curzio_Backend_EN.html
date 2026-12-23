@@ -58,7 +58,7 @@
 
   <section>
     <h2>Summary</h2>
-    <p class="summary">Three years of experience building APIs and data systems in production with Node.js and TypeScript, focused on architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5 and took to production an administrative and accounting management system connected to an existing CRM through a dual-database architecture. In parallel, tech lead of 2winGs, a B2B platform I build end to end: API, infrastructure and security.</p>
+    <p class="summary">Three years of experience building APIs and data systems in production with Node.js and TypeScript, focused on architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5 and took to production an administrative and accounting management system connected to an existing CRM through a dual-database architecture. In parallel, tech lead of Dovvy, a B2B platform I build end to end: API, infrastructure and security.</p>
   </section>
 
   <section>
@@ -74,7 +74,7 @@
       </article>
       <article class="job">
         <header>
-          <h3>Full-Stack Developer and Tech Lead (Freelance)<span class="at"> — </span>2winGs International Group LLC</h3>
+          <h3>Full-Stack Developer and Tech Lead (Freelance)<span class="at"> — </span>Dovvy</h3>
           <p class="meta">Aug 2026 — Present<span class="sep">·</span>Remote</p>
         </header>
         <ul><li>Designed the architecture and build order of the product, from the data model to the API contract, written down as technical decisions before any code.</li><li>API in NestJS on Fastify with Drizzle and PostgreSQL, and background jobs with BullMQ and Redis: delivered end to end sign-up and sign-in with email verification and password recovery, the talent profile, validation with a review queue and levels, reputation with its own index, a weekly ranking and achievements, challenges, subscriptions with Stripe Billing and the company space, plus an internal back office behind Cloudflare Access.</li><li>Privacy rules enforced in the data layer instead of the interface: a company reaches a full profile only for someone who applied to its opening.</li><li>Security: private files behind short-lived signed URLs, and an operation id on every write so a retry cannot duplicate its effect.</li><li>Plans, prices, limits, permissions and reputation index weights live in the database, with no hard-coded values.</li><li>Infrastructure and automated deployment: API and worker live on a dedicated server under PM2, dashboard on Cloudflare Pages, and the build always outside the production machine.</li><li>Automated deployment on GitHub Actions: it builds off the server, copies the artifact over SSH, runs the migrations and only then restarts, with nginx as a reverse proxy in front of the API and two separate environments over HTTPS. The database is dumped daily to another provider, and the dump was restored against a throwaway database to prove it works.</li><li>Two full security audits with every finding closed and verified live: rate limiting moved to Redis, SSH hardened to keys only, and mail authentication (SPF, DKIM and DMARC) verified in production.</li></ul>
@@ -85,7 +85,7 @@
           <h3>Full-Stack Developer<span class="at"> — </span>Cognitive Link — Consulting &amp; IT Solutions</h3>
           <p class="meta">Mar 2025 — May 2026<span class="sep">·</span>La Plata, Argentina</p>
         </header>
-        <ul><li>Built a multi-tenant SaaS platform from scratch (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.</li><li>Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.</li><li>Scheduled jobs (cron) to send notifications and reminders to users automatically.</li><li>Continuous deployment: autonomous setup and management of the production environments on Vercel.</li></ul>
+        <ul><li>Developed, as part of a team, a multi-tenant SaaS platform (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.</li><li>Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.</li><li>Scheduled jobs (cron) to send notifications and reminders to users automatically.</li><li>Continuous deployment: autonomous setup and management of the production environments on Vercel.</li></ul>
         <p class="stack"><strong>Stack:</strong> Next.js 14 · Node.js · TypeScript · PostgreSQL · Supabase · Tailwind CSS</p>
       </article>
       <article class="job">
