@@ -10,6 +10,9 @@ cuenta de qué se tocó y cuándo. Se cierra una versión con `npm run release`.
 
 ## [Sin publicar]
 
+
+## [1.1.0] - 2026-12-23
+
 ### Agregado
 
 - Variante del CV para búsquedas de Ruby on Rails, en los dos idiomas: `npm run cv -- rails` y `npm run cv -- rails en`. Sube Rails al resumen y al primer grupo de habilidades, y recorta los dos puestos actuales para entrar en dos páginas.
