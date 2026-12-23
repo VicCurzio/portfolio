@@ -21,7 +21,7 @@ const es = {
     title: "Desarrollador Full-Stack",
     subtitle: "TypeScript · Next.js · PostgreSQL · IA aplicada",
     tagline:
-      "Tres años construyendo productos de punta a punta con TypeScript, Next.js y PostgreSQL. Levanté dos plataformas sobre Next.js y Supabase, y en Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción. Hoy soy líder técnico de 2winGs, una plataforma B2B que construyo entera. En proyecto propio construí un sistema de preguntas sobre documentación privada (RAG) con PostgreSQL y pgvector: embeddings, búsqueda híbrida —semántica más palabras exactas, fusionadas por posición—, agente con herramientas y evaluación automática de la recuperación, con el acierto medido antes y después de cada cambio en vez de estimado. Trabajo todos los días con agentes de codificación, con la especificación escrita antes del código.",
+      "Tres años construyendo productos de punta a punta con TypeScript, Next.js y PostgreSQL. Desarrollé dos plataformas sobre Next.js, una de ellas en equipo, y en Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción. Hoy soy líder técnico de Dovvy, una plataforma B2B que construyo entera. En proyecto propio construí un sistema de preguntas sobre documentación privada (RAG) con PostgreSQL y pgvector: embeddings, búsqueda híbrida —semántica más palabras exactas, fusionadas por posición—, agente con herramientas y evaluación automática de la recuperación, con el acierto medido antes y después de cada cambio en vez de estimado. Trabajo todos los días con agentes de codificación, con la especificación escrita antes del código.",
   },
 
   experience: {
@@ -51,7 +51,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "React",
@@ -79,7 +79,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Construí desde cero una plataforma SaaS multi-tenant con Next.js 14, TypeScript y Supabase, extendiendo el modelo relacional a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
+        "Desarrollé en equipo una plataforma SaaS multi-tenant con Next.js 14, TypeScript y Supabase, extendiendo el modelo relacional a más de 24 tablas con aislamiento seguro de datos por cliente y control de acceso por roles. Llegó a producción con 5 negocios operando en paralelo sobre la misma instancia.",
         "Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para la gestión automática de turnos y pagos.",
         "Tareas programadas (cron jobs) para el envío automático de notificaciones y recordatorios.",
         "Despliegue continuo: configuración y gestión autónoma de los entornos productivos en Vercel.",

@@ -47,10 +47,10 @@ export const projectsText: Record<ProjectName, ProjectText> = {
     ],
     repoNote: "Private repositories (the client's self-hosted GitLab)",
   },
-  "2winGs": {
-    period: "2026 — In progress",
+  "Dovvy": {
+    period: "2026 · In production",
     summary:
-      "B2B professional network for creative talent, for 2winGs International Group LLC: a living profile with measurable reputation, levels and curated opportunities. I am the developer and tech lead.",
+      "B2B professional network for creative talent: a living profile with measurable reputation, levels and curated opportunities. I am the developer and tech lead.",
     did: [
       "Design of the architecture and of the build order of the system, from the data model to the API contract.",
       "Finished end to end, with their screens: sign-up and sign-in with email verification and password recovery; the talent profile with skills, links, experience and CV; talent validation with a review queue, levels and email notifications; the weekly ranking; subscriptions with Stripe Billing; the space where companies publish challenges; and a back office for the internal team, behind Cloudflare Access and with no login form of its own.",
@@ -171,7 +171,7 @@ export const projectsText: Record<ProjectName, ProjectText> = {
     did: [
       "Full design and development: animated intro, project select screen with a dialogue box, and original pixel art.",
       "Two languages and light and dark themes, with text contrast measured in both.",
-      "Content separated from the code: the site, the six PDF CVs and the share image all come from the same data.",
+      "Content separated from the code: the site, the PDF CVs and the share image all come from the same data.",
     ],
     how: [
       "Next.js with the App Router and static output, published on GitHub Pages after lint and type checks pass.",
@@ -184,6 +184,7 @@ export const projectsText: Record<ProjectName, ProjectText> = {
 export const linkLabels: Record<LinkLabel, string> = {
   Código: "Code",
   "Ver demo": "Live demo",
+  "Ver sitio": "Visit site",
 };
 
 export const repoRoles: Record<RepoRole, string> = {
@@ -197,7 +198,6 @@ export const repoStatuses: Record<RepoStatus, string> = {
   "En desarrollo": "In progress",
   "Repositorio del equipo": "Team repository",
   "Repositorio de la empresa": "Company repository",
-  "Quedó en ideación": "Stopped at the idea stage",
   "Retomado en 2026": "Picked up again in 2026",
   "Backends en producción": "Back ends live",
   Online: "Online",
@@ -212,9 +212,7 @@ export const repoDescriptions: Record<RepoName, string> = {
   "Sistema Inari":
     "The second system of that same collaboration: a multi-business sales platform in Next.js and Supabase, with marketplace, stock, orders, deliveries and take away, plus a public site per store with pages configurable from the panel.",
   Unagi:
-    "Ruby on Rails app for construction management at Felanix Construcciones. I worked as a contributor inside the team during the internship, adding business logic and automations on top of an existing code base.",
-  OfiJobs:
-    "Services marketplace with Spring Boot and React. I took part as a contributor in a team of several developers; the project never got past the idea stage.",
+    "Ruby on Rails app for construction management at Felanix Construcciones. I worked as a contributor inside the team, adding business logic and automations on top of an existing code base.",
   Cicaré:
     "Technical documentation portal for helicopters with Next.js, PostgreSQL and Drizzle: permissions over sensitive data, hierarchical content and approval flows. I built it end to end as a freelancer; it was on hold and started moving again in 2026. With the same client a second system began, for stock of parts and assemblies at the plant (React + Express + SQLite), in development today.",
   "Bot de WhatsApp":

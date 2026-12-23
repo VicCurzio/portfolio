@@ -35,7 +35,7 @@ const es = {
     title: "Desarrollador Backend",
     subtitle: "Node.js · TypeScript · Arquitecturas escalables · IA aplicada",
     tagline:
-      "Tres años construyendo backend en producción con Node.js y TypeScript, con foco en arquitectura e integridad de datos. En Grupo DELSUD soy referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión de 20 módulos, lo conecté con un CRM de ~25 modelos que ya estaba en producción y lo puse en marcha sin ventana de corte, y bajé sus consultas más pesadas de 3 segundos a 0,6. En paralelo soy líder técnico de 2winGs, una plataforma B2B donde las decisiones de arquitectura son mías: NestJS sobre Fastify, PostgreSQL, colas con Redis y despliegue automatizado. En proyecto propio construí un sistema de preguntas sobre documentación privada (RAG con PostgreSQL y pgvector) sobre 340 notas y 5.338 fragmentos, con una evaluación automática de 34 preguntas que hoy da 89% de acierto y 100% de rechazo correcto cuando la respuesta no está en los documentos. Trabajo todos los días con agentes de codificación, con la especificación escrita antes del código.",
+      "Tres años construyendo backend en producción con Node.js y TypeScript, con foco en arquitectura e integridad de datos. En Grupo DELSUD soy referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión de 20 módulos, lo conecté con un CRM de ~25 modelos que ya estaba en producción y lo puse en marcha sin ventana de corte, y bajé sus consultas más pesadas de 3 segundos a 0,6. En paralelo soy líder técnico de Dovvy, una plataforma B2B donde las decisiones de arquitectura son mías: NestJS sobre Fastify, PostgreSQL, colas con Redis y despliegue automatizado. En proyecto propio construí un sistema de preguntas sobre documentación privada (RAG con PostgreSQL y pgvector) sobre 340 notas y 5.338 fragmentos, con una evaluación automática de 34 preguntas que hoy da 89% de acierto y 100% de rechazo correcto cuando la respuesta no está en los documentos. Trabajo todos los días con agentes de codificación, con la especificación escrita antes del código.",
   },
 
   experience: {
@@ -54,7 +54,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["TypeScript", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "BullMQ", "Docker", "nginx", "PM2", "GitHub Actions", "Cloudflare R2"],
       highlights: [
         "Diseñé la arquitectura y el orden de construcción del producto, del modelo de datos al contrato de la API, documentado como decisiones técnicas antes de escribir una línea de código.",
@@ -70,7 +70,7 @@ const es = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "5 negocios operando en paralelo sobre una misma instancia: construí desde cero una plataforma SaaS multi-tenant con Next.js, TypeScript y Supabase, con más de 24 tablas, aislamiento de datos por cliente y control de acceso por roles.",
+        "5 negocios operando en paralelo sobre una misma instancia: desarrollé en equipo una plataforma SaaS multi-tenant con Next.js, TypeScript y Supabase, con más de 24 tablas, aislamiento de datos por cliente y control de acceso por roles.",
         "Integraciones con el SDK de Mercado Pago y la API de Google Calendar (OAuth 2.0) para automatizar la gestión de turnos y pagos.",
         "Tareas programadas para el envío automático de notificaciones y recordatorios.",
       ],
@@ -110,7 +110,7 @@ const es = {
 // query optimization, system design, CI/CD, unit / integration / end-to-end
 // tests, agentic coding tools. AWS no va: no lo usa (Cloudflare mas servidor
 // propio), y por eso tampoco Amazon S3 en el stack. Docker va en Felanix y en
-// 2winGs (Redis en contenedor, dicho por Victor), no en DELSUD.
+// Dovvy (Redis en contenedor, dicho por Victor), no en DELSUD.
 //
 //   npm run cv -- backend-ia en  ->  cv/CV_Victor_Curzio_Backend_IA_EN.pdf
 const en = {
@@ -118,7 +118,7 @@ const en = {
     title: "Full-Stack Engineer",
     subtitle: "Node.js · TypeScript · Backend Architecture · AI-Native Development",
     tagline:
-      "Three years building backend systems in production with Node.js and TypeScript, focused on system design and data integrity. At Grupo DELSUD I am the technical reference for a team of 5: I designed a 20-module management system from scratch, connected it to a ~25-model CRM already in production and launched it with no cutover window. I also brought its heaviest queries down from 3 seconds to 0.6 through query optimization. In parallel I am tech lead at 2winGs, an early-stage B2B product where I own the architecture: I defined the system design and the build order before writing any code, on NestJS with Fastify, PostgreSQL, Redis queues and automated CI/CD. On a personal project I built a question-answering system over private documentation (RAG on PostgreSQL and pgvector) covering 340 notes and 5,338 chunks, with an automated 34-question evaluation that scores 89% correct answers and 100% correct refusals when the answer is not in the documents. I work every day with agentic coding tools, with the specification written before the code.",
+      "Three years building backend systems in production with Node.js and TypeScript, focused on system design and data integrity. At Grupo DELSUD I am the technical reference for a team of 5: I designed a 20-module management system from scratch, connected it to a ~25-model CRM already in production and launched it with no cutover window. I also brought its heaviest queries down from 3 seconds to 0.6 through query optimization. In parallel I am tech lead at Dovvy, a B2B product in production where I own the architecture: I defined the system design and the build order before writing any code, on NestJS with Fastify, PostgreSQL, Redis queues and automated CI/CD. On a personal project I built a question-answering system over private documentation (RAG on PostgreSQL and pgvector) covering 340 notes and 5,338 chunks, with an automated 34-question evaluation that scores 89% correct answers and 100% correct refusals when the answer is not in the documents. I work every day with agentic coding tools, with the specification written before the code.",
   },
 
   experience: {
@@ -129,7 +129,7 @@ const en = {
         "20 functional modules (contracts, collections, cash flow, inflation indexing, reporting): I designed the architecture of an administrative and accounting management system from scratch and took it to production.",
         "From 3 seconds to 0.6 on the system's heaviest queries, five times faster: query optimization and indexing driven by measurement, not by intuition.",
         "Two databases in one product: I connected the existing CRM (Sequelize, ~25 models) with the new system (Drizzle ORM) through a dual-database architecture with automatic two-way synchronisation, and no cutover window for users.",
-        "I built the workday time-tracking module end to end: 14 REST endpoints and an immutable append-only log that nobody can edit after the fact, with role-based permissions.",
+        "I built the workday time-tracking module end to end: 15 REST endpoints and an immutable append-only log that nobody can edit after the fact, with role-based permissions.",
         "Technical reference for a team of 5 (2 devs, UX, QA, PM): I set the code standards, review changes and take part in the key technical decisions together with the tech lead.",
         "Microservices architecture in the group's internal ERP: one Node/PostgreSQL service per department, with real-time notifications over WebSocket between them.",
         "Fixed critical data-integrity bugs, including race conditions on concurrent record creation and on the synchronisation between the two systems.",
@@ -137,10 +137,10 @@ const en = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["TypeScript", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "BullMQ", "Docker", "nginx", "PM2", "GitHub Actions", "Playwright", "Cloudflare R2"],
       highlights: [
-        "Early-stage product: I defined the system design and the build order, from the data model to the REST API contract, written down as technical decisions before writing a line of code.",
+        "Product in production: I defined the system design and the build order, from the data model to the REST API contract, written down as technical decisions before writing a line of code.",
         "REST API in NestJS on Fastify with Drizzle and PostgreSQL, and heavy work moved to background jobs with BullMQ and Redis (run in Docker) so the user's request does not wait for it.",
         "CI/CD on GitHub Actions: it builds off the server, copies the artifact over SSH, runs the migrations and only then restarts the process, with nginx as a reverse proxy in front of the API and two separate environments over HTTPS.",
         "Daily database backup to a provider other than the one hosting the server, restored against a throwaway database to prove it works: a backup nobody has restored is not a backup.",
@@ -153,7 +153,7 @@ const en = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "5 businesses running in parallel on a single instance: I built a multi-tenant SaaS platform from scratch with Next.js, TypeScript and Supabase, with more than 24 tables, per-client data isolation and role-based access control.",
+        "5 businesses running in parallel on a single instance: I worked in a team building a multi-tenant SaaS platform with Next.js, TypeScript and Supabase, with more than 24 tables, per-client data isolation and role-based access control.",
         "Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) to automate appointment and payment handling.",
         "Scheduled jobs to send notifications and reminders automatically.",
       ],

@@ -5,10 +5,11 @@ import { HERO, SCARF } from "./pixelArt";
 import { PixelSprite } from "./PixelSprite";
 import { Skyline, Tower } from "./Skyline";
 
-// Duracion de cada tramo, en milisegundos. Total: nueve segundos. Es corto a
-// proposito: el homenaje tiene que caber antes de que alguien se impaciente.
-// La unica forma de saltearla es el boton, que esta desde el primer cuadro:
-// asi no se corta sola al apoyar una tecla o al tocar la pantalla sin querer.
+// Duracion de cada tramo, en milisegundos. Al cargar la pagina corre solo el
+// titulo: quien entra a ver un perfil no puede esperar nueve segundos. La
+// version completa, con la ciudad y la torre, queda en el boton del nav.
+// Se saltea con el boton, que esta desde el primer cuadro, o con Escape. Las
+// demas teclas y los toques no la cortan, para que no pase sin querer.
 const CITY_MS = 3400;
 const TOWER_MS = 3000;
 const TITLE_MS = 2600;
@@ -65,6 +66,8 @@ type OpeningIntroProps = {
 export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
   const [phase, setPhase] = useState<Phase>(null);
   const timers = useRef<number[]>([]);
+  const skipRef = useRef<HTMLButtonElement>(null);
+  const running = phase !== null && phase !== "out";
 
   const clearTimers = useCallback(() => {
     timers.current.forEach((t) => window.clearTimeout(t));
@@ -77,7 +80,13 @@ export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
     timers.current.push(window.setTimeout(() => setPhase(null), FADE_MS));
   }, [clearTimers]);
 
-  const start = useCallback(() => {
+  const startTitle = useCallback(() => {
+    clearTimers();
+    setPhase("title");
+    timers.current.push(window.setTimeout(finish, TITLE_MS));
+  }, [clearTimers, finish]);
+
+  const startFull = useCallback(() => {
     clearTimers();
     setPhase("city");
     timers.current.push(window.setTimeout(() => setPhase("tower"), CITY_MS));
@@ -86,7 +95,7 @@ export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
   }, [clearTimers, finish]);
 
   // Arranca en cada carga de la pagina, salvo que el sistema pida menos
-  // movimiento. El boton del nav dispara el evento para volver a verla sin
+  // movimiento. El boton del nav dispara el evento para ver la completa sin
   // recargar.
   useEffect(() => {
     const quiet = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -94,14 +103,14 @@ export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
     // recien despues cambiar de estado evita el render en cascada.
     const salta = quiet || yaCorrio;
     if (!salta) yaCorrio = true;
-    const boot = salta ? undefined : window.setTimeout(start, 0);
-    window.addEventListener(PLAY_INTRO_EVENT, start);
+    const boot = salta ? undefined : window.setTimeout(startTitle, 0);
+    window.addEventListener(PLAY_INTRO_EVENT, startFull);
     return () => {
       if (boot) window.clearTimeout(boot);
-      window.removeEventListener(PLAY_INTRO_EVENT, start);
+      window.removeEventListener(PLAY_INTRO_EVENT, startFull);
       clearTimers();
     };
-  }, [start, clearTimers]);
+  }, [startTitle, startFull, clearTimers]);
 
   // Mientras corre la intro, el fondo no scrollea.
   useEffect(() => {
@@ -112,6 +121,36 @@ export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
       document.body.style.overflow = previous;
     };
   }, [phase]);
+
+  // Mientras corre es un dialogo: el foco entra al boton de saltar, no se
+  // escapa a la pagina tapada, y al terminar vuelve a donde estaba.
+  useEffect(() => {
+    if (!running) return;
+    const previous = document.activeElement;
+    const skip = skipRef.current;
+    skip?.focus({ preventScroll: true });
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        finish();
+      } else if (event.key === "Tab") {
+        // El boton es lo unico enfocable del dialogo.
+        event.preventDefault();
+        skip?.focus({ preventScroll: true });
+      }
+    }
+
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      if (previous instanceof HTMLElement && previous !== document.body) {
+        previous.focus({ preventScroll: true });
+      } else {
+        skip?.blur();
+      }
+    };
+  }, [running, finish]);
 
   if (!phase) return null;
 
@@ -169,7 +208,7 @@ export function OpeningIntro({ name, role, place, text }: OpeningIntroProps) {
 
       <div className="intro__scanlines" aria-hidden="true" />
 
-      <button type="button" className="intro__skip" onClick={finish}>
+      <button ref={skipRef} type="button" className="intro__skip" onClick={finish}>
         {text.skip}
       </button>
     </div>

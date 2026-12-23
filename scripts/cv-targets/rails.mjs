@@ -17,10 +17,10 @@
 //    Tailwind y Bootstrap), y CI/CD nombra GitLab CI.
 // 3. El curso profesional de Rails pasa a primero de Cursos: es el unico del
 //    listado que el aviso nombra.
-// 4. Grupo DELSUD y 2winGs bajan a seis highlights cada uno. El CV general sale
+// 4. Grupo DELSUD y Dovvy bajan a seis highlights cada uno. El CV general sale
 //    en tres paginas con 12 y 13; recortado entra en dos.
 // 5. Los highlights de esos dos puestos estan actualizados a noviembre de 2026.
-//    El contenido base describe agosto: dice que de 2winGs solo esta entregada
+//    El contenido base describe agosto: dice que de Dovvy solo esta entregada
 //    la primera etapa y que la marca la define el cliente mas adelante, y las
 //    dos cosas ya no son ciertas. Esta variante lo corrige en su propio archivo;
 //    arreglarlo en portfolio.ts y portfolio.en.ts queda pendiente aparte.
@@ -28,8 +28,7 @@
 //    CV no los declaraba, aunque la tarjeta del sitio ya dice que el despliegue
 //    sale de un GitLab self-hosted.
 //
-// Lo que NO dice, a proposito: el nombre del producto de 2winGs ni su dominio.
-// El cliente autorizo nombrar el empleo, no el producto, hasta que salga.
+// El puesto figura como Dovvy: el producto ya salio, asi que se lo nombra.
 //
 // Felanix va con los bullets ampliados: es el puesto relevante del aviso.
 //
@@ -40,7 +39,7 @@ const es = {
     title: "Desarrollador Full-Stack",
     subtitle: "Ruby on Rails · React · Contenedores y CI/CD",
     tagline:
-      "Desarrollador full-stack con experiencia en producción en Ruby on Rails: Rails con Active Record y PostgreSQL sobre Docker en Felanix Construcciones, donde automaticé procesos manuales de un sistema de gestión de obras y desarrollé su lógica de negocio central. Desde entonces trabajo sobre el mismo stack que pide esta búsqueda: React y Next.js en el front, Node.js, TypeScript y Python en el back, aplicaciones en contenedores, entornos de nube y pipelines de CI/CD en GitLab CI y GitHub Actions. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción conectado a un CRM existente. En paralelo, líder técnico de 2winGs, una plataforma B2B que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.",
+      "Desarrollador full-stack con experiencia en producción en Ruby on Rails: Rails con Active Record y PostgreSQL sobre Docker en Felanix Construcciones, donde automaticé procesos manuales de un sistema de gestión de obras y desarrollé su lógica de negocio central. Desde entonces trabajo sobre el mismo stack que pide esta búsqueda: React y Next.js en el front, Node.js, TypeScript y Python en el back, aplicaciones en contenedores, entornos de nube y pipelines de CI/CD en GitLab CI y GitHub Actions. En Grupo DELSUD fui referente técnico de un equipo de 5 personas: diseñé desde cero un sistema de gestión administrativo-contable y lo llevé a producción conectado a un CRM existente. En paralelo, líder técnico de Dovvy, una plataforma B2B que construyo de punta a punta: arquitectura, infraestructura, seguridad y diseño.",
   },
 
   experience: {
@@ -72,7 +71,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "NestJS",
@@ -147,7 +146,7 @@ const en = {
     title: "Full-Stack Developer",
     subtitle: "Ruby on Rails · React · Containers and CI/CD",
     tagline:
-      "Full-stack developer with production experience in Ruby on Rails: Rails with Active Record and PostgreSQL on Docker at Felanix Construcciones, where I automated manual processes of a construction management system and built its core business logic. Since then I have worked across the same stack this role calls for: React and Next.js on the front, Node.js, TypeScript and Python on the back, containerized applications, cloud environments and CI/CD pipelines on GitLab CI and GitHub Actions. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch and took it to production, connected to an existing CRM. In parallel, tech lead of 2winGs, a B2B talent platform I build end to end: architecture, infrastructure, security and design.",
+      "Full-stack developer with production experience in Ruby on Rails: Rails with Active Record and PostgreSQL on Docker at Felanix Construcciones, where I automated manual processes of a construction management system and built its core business logic. Since then I have worked across the same stack this role calls for: React and Next.js on the front, Node.js, TypeScript and Python on the back, containerized applications, cloud environments and CI/CD pipelines on GitLab CI and GitHub Actions. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch and took it to production, connected to an existing CRM. In parallel, tech lead of Dovvy, a B2B talent platform I build end to end: architecture, infrastructure, security and design.",
   },
 
   experience: {
@@ -179,7 +178,7 @@ const en = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: [
         "TypeScript",
         "NestJS",

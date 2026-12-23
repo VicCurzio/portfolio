@@ -58,7 +58,7 @@
 
   <section>
     <h2>Summary</h2>
-    <p class="summary">Three years building production systems with Node.js and TypeScript, focused on software architecture, infrastructure and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of 2winGs, a B2B platform I build end to end: API, deployment pipeline, infrastructure and security.</p>
+    <p class="summary">Three years building production systems with Node.js and TypeScript, focused on software architecture, infrastructure and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of Dovvy, a B2B platform I build end to end: API, deployment pipeline, infrastructure and security.</p>
   </section>
 
   <section>
@@ -74,7 +74,7 @@
       </article>
       <article class="job">
         <header>
-          <h3>Full-Stack Developer and Tech Lead (Freelance)<span class="at"> — </span>2winGs International Group LLC</h3>
+          <h3>Full-Stack Developer and Tech Lead (Freelance)<span class="at"> — </span>Dovvy</h3>
           <p class="meta">Aug 2026 — Present<span class="sep">·</span>Remote</p>
         </header>
         <ul><li>Designed the architecture and the build order of the product, from the data model to the API contract, written down as technical decisions before any code.</li><li>Infrastructure and automated deployment end to end: API and worker live on a dedicated Linux server under PM2, dashboard on Cloudflare Pages, and the build always outside the production machine.</li><li>Deployment pipeline on GitHub Actions: it builds off the server, copies the artifact over SSH, runs the migrations and only then restarts the process, with nginx as a reverse proxy in front of the API and two separate environments over HTTPS.</li><li>Backups with a tested restore: a daily database dump by cron to a provider other than the one hosting the server, restored against a throwaway database to prove it works. The alarm fires on silence, when the dump did not arrive, not when it succeeds.</li><li>Six startup guards that abort the process if the declared environment does not match the database or if production keys are present outside production, plus a health endpoint watched from outside that sends mail and logs carrying a request identifier.</li><li>API in NestJS on Fastify with Drizzle and PostgreSQL, and background jobs with BullMQ and Redis: sign-up and sign-in, the talent profile, validation, reputation with its own index, a weekly ranking and achievements, challenges, subscriptions with Stripe Billing, the company space and an internal back office behind Cloudflare Access, all delivered end to end.</li><li>Private files behind short-lived signed URLs, an operation id on every write so a retry cannot duplicate its effect, and privacy enforced in the data layer instead of the interface.</li><li>End-to-end tests in Playwright against the build as the main suite, plus unit tests for the pure logic.</li><li>Technical and regulatory analysis of the fund custody planned in the roadmap: built on top of a licensed processor, with money modelled as entries that are never edited from the very first schema.</li></ul>
@@ -85,7 +85,7 @@
           <h3>Full-Stack Developer<span class="at"> — </span>Cognitive Link — Consulting &amp; IT Solutions</h3>
           <p class="meta">Mar 2025 — May 2026<span class="sep">·</span>La Plata, Argentina</p>
         </header>
-        <ul><li>Built a multi-tenant SaaS platform from scratch (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.</li><li>Continuous deployment: autonomous setup and management of the production environments on Vercel.</li><li>Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.</li><li>Scheduled jobs (cron) to send notifications and reminders to users automatically.</li></ul>
+        <ul><li>Developed, as part of a team, a multi-tenant SaaS platform (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.</li><li>Continuous deployment: autonomous setup and management of the production environments on Vercel.</li><li>Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.</li><li>Scheduled jobs (cron) to send notifications and reminders to users automatically.</li></ul>
         <p class="stack"><strong>Stack:</strong> Next.js 14 · Node.js · TypeScript · PostgreSQL · Supabase · Tailwind CSS</p>
       </article>
       <article class="job">

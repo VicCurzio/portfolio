@@ -11,8 +11,8 @@ import type { Lang } from "./i18n";
 const es = {
   nav: {
     links: [
-      { href: "#experiencia", label: "Experiencia" },
       { href: "#proyectos", label: "Proyectos" },
+      { href: "#experiencia", label: "Experiencia" },
       { href: "#habilidades", label: "Stack" },
       { href: "#formacion", label: "Formación" },
       { href: "#contacto", label: "Contacto" },
@@ -39,6 +39,7 @@ const es = {
     write: "Escribime",
     copied: "Mail copiado",
     cv: "Descargar CV",
+    projects: "Ver proyectos",
     github: "GitHub",
     scrollCue: "Bajá para empezar",
     portrait: "Retrato en pixel art",
@@ -57,7 +58,7 @@ const es = {
     how: "Cómo lo resolví",
     others: "Otros repositorios",
     othersText:
-      "Proyectos de terceros en los que participé como colaborador, y trabajos que quedaron frenados.",
+      "Proyectos de terceros en los que participé como colaborador, más herramientas propias y pruebas técnicas.",
     code: "Código",
     privateRepo: "Repositorio privado",
     coverAlt: "Primera pantalla de",
@@ -112,8 +113,8 @@ export type Ui = typeof es;
 const en: Ui = {
   nav: {
     links: [
-      { href: "#experiencia", label: "Experience" },
       { href: "#proyectos", label: "Projects" },
+      { href: "#experiencia", label: "Experience" },
       { href: "#habilidades", label: "Stack" },
       { href: "#formacion", label: "Education" },
       { href: "#contacto", label: "Contact" },
@@ -138,6 +139,7 @@ const en: Ui = {
     write: "Email me",
     copied: "Email copied",
     cv: "Download CV",
+    projects: "See projects",
     github: "GitHub",
     scrollCue: "Scroll down to start",
     portrait: "Pixel art portrait",
@@ -156,7 +158,7 @@ const en: Ui = {
     how: "How I solved it",
     others: "Other repositories",
     othersText:
-      "Third-party projects I contributed to, and work that was put on hold.",
+      "Third-party projects I contributed to, plus my own tools and technical tests.",
     code: "Code",
     privateRepo: "Private repository",
     coverAlt: "Opening screen of",
@@ -194,7 +196,7 @@ const en: Ui = {
     ariaLabel: "Contact",
     email: "Email",
     cv: "Resume",
-    cvValue: "CV in PDF (Spanish)",
+    cvValue: "CV in PDF",
     madeWith: "built with Next.js",
   },
   meta: {

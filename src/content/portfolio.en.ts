@@ -29,9 +29,9 @@ export const profileText = {
   // Lo genera `npm run cv -- en` y lo copia a public/, igual que el de espanol.
   cv: "/CV_Victor_Curzio_EN.pdf",
   intro:
-    "Software architecture and data integrity. I took a management system to production at Grupo DELSUD and I am now tech lead at 2winGs.",
+    "Software architecture and data integrity. I took a management system to production at Grupo DELSUD and I am now tech lead at Dovvy.",
   tagline:
-    "Focused on software architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of 2winGs, a B2B talent platform I build end to end: architecture, infrastructure, security and design.",
+    "Focused on software architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of Dovvy, a B2B talent platform I build end to end: architecture, infrastructure, security and design.",
 };
 
 export const experienceText: Record<Company, JobText> = {
@@ -50,7 +50,7 @@ export const experienceText: Record<Company, JobText> = {
       "Was the technical reference for a team of 5 (2 devs, UX, QA, PM): set the code standards and took part in the key technical decisions. Fixed critical data-integrity bugs, including race conditions on concurrent record creation, and improved the performance of the heaviest queries, down from 3 seconds to 0.6.",
     ],
   },
-  "2winGs International Group LLC": {
+  "Dovvy": {
     role: "Full-Stack Developer and Tech Lead (Freelance)",
     period: "Aug 2026 — Present",
     location: "Remote",
@@ -68,7 +68,7 @@ export const experienceText: Record<Company, JobText> = {
     period: "Mar 2025 — May 2026",
     location: "La Plata, Argentina",
     highlights: [
-      "Built a multi-tenant SaaS platform from scratch (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
+      "Developed, as part of a team, a multi-tenant SaaS platform (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
       "Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.",
       "Scheduled jobs (cron) to send notifications and reminders to users automatically.",
       "Continuous deployment: autonomous setup and management of the production environments on Vercel.",

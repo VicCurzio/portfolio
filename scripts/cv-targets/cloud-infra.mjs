@@ -16,7 +16,7 @@ const en = {
     title: "Full-Stack Engineer",
     subtitle: "Back-end · Software Architecture · Cloud & Infrastructure",
     tagline:
-      "Three years building production systems with Node.js and TypeScript, focused on software architecture, infrastructure and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of 2winGs, a B2B platform I build end to end: API, deployment pipeline, infrastructure and security.",
+      "Three years building production systems with Node.js and TypeScript, focused on software architecture, infrastructure and data integrity. At Grupo DELSUD I was the technical reference for a team of 5: I designed an administrative and accounting management system from scratch, connected it to an existing CRM through a dual-database architecture and took it to production. In parallel, tech lead of Dovvy, a B2B platform I build end to end: API, deployment pipeline, infrastructure and security.",
   },
 
   experience: {
@@ -34,7 +34,7 @@ const en = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["TypeScript", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "BullMQ", "GitHub Actions", "nginx", "PM2", "Cloudflare", "Playwright", "React"],
       highlights: [
         "Designed the architecture and the build order of the product, from the data model to the API contract, written down as technical decisions before any code.",
@@ -51,7 +51,7 @@ const en = {
 
     "Cognitive Link — Consulting & IT Solutions": {
       highlights: [
-        "Built a multi-tenant SaaS platform from scratch (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
+        "Developed, as part of a team, a multi-tenant SaaS platform (retail and clinical), extending the base relational model to more than 24 tables with safe per-client data isolation and role-based access control. It reached production with 5 businesses operating in parallel on the same instance.",
         "Continuous deployment: autonomous setup and management of the production environments on Vercel.",
         "Integrations with the Mercado Pago SDK and the Google Calendar API (OAuth 2.0) for automatic appointment and payment handling.",
         "Scheduled jobs (cron) to send notifications and reminders to users automatically.",

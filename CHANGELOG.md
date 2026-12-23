@@ -10,6 +10,31 @@ cuenta de qué se tocó y cuándo. Se cierra una versión con `npm run release`.
 
 ## [Sin publicar]
 
+### Agregado
+
+- Botón "Ver proyectos" en la portada. En el celular la barra no muestra las secciones y no había forma de saltar a ellos.
+- Enlace al sitio de Dovvy en su tarjeta.
+- La intro se saltea también con Escape, y el teclado ya no se va a la página que está tapada.
+- La medición de Lighthouse exige un piso de 95 en accesibilidad y suma la página en inglés.
+
+### Cambiado
+
+- Al entrar corre solo el título de la intro, menos de tres segundos en vez de nueve. La completa queda en "Ver intro".
+- Los proyectos van antes que la experiencia, y CV Match es el primero: es el que aparece abierto y se puede probar.
+- 2winGs pasa a llamarse Dovvy en el sitio y en todos los CV, y figura en producción, con carátula nueva.
+- El trabajo en Cognitive Link se cuenta como hecho en equipo, en el sitio y en todos los CV. Antes decía "desde cero" y contradecía a Proyectos.
+- Los textos más chicos de la portada y del pie pasan de 8 a 11 píxeles.
+
+### Arreglado
+
+- La página en inglés decía que su CV estaba en español.
+- La página en inglés se declaraba en español ante el navegador, que podía ofrecer traducirla.
+- Felanix figuraba como empleo en Experiencia y como pasantía en Proyectos: fue un empleo.
+- El README y la tarjeta del portfolio decían "seis CV", y son más.
+
+### Quitado
+
+- OfiJobs, que no pasó de la idea.
 
 ## [1.1.0] - 2026-12-23
 

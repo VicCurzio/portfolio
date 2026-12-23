@@ -6,8 +6,8 @@
 
 Sitio personal con el estilo de una consola de 8 bits: experiencia, proyectos,
 stack, formación y contacto, en español y en inglés. Es estático, carga rápido y
-todo su contenido sale de archivos de datos, igual que los seis CV en PDF que
-ofrece para descargar.
+todo su contenido sale de archivos de datos, igual que el CV en PDF que
+ofrece para descargar, uno por idioma.
 
 **En producción:** <https://viccurzio.github.io/portfolio/> ·
 [versión en inglés](https://viccurzio.github.io/portfolio/en/)
@@ -15,7 +15,8 @@ ofrece para descargar.
 ## Qué tiene
 
 - **Intro animada** al estilo de la pantalla de presentación de una consola, que
-  se puede saltear y no aparece si el sistema pide menos movimiento.
+  se puede saltear con el botón o con Escape y no aparece si el sistema pide menos movimiento. Al entrar
+  corre solo el título; la versión completa está en "Ver intro".
 - **Selección de proyectos** como en un juego, con un cuadro de diálogo que
   escribe el resumen letra por letra junto al retrato en pixel art.
 - **Dos idiomas y dos temas**, claro y oscuro, con el contraste de texto medido
@@ -63,7 +64,7 @@ las copia. Si cambia el contenido del que salen, hay que volver a correrlos.
 
 | Comando | Qué genera |
 |---|---|
-| `npm run cv:all` | Los seis CV en `cv/`. El completo de cada idioma también va a `public/`, que es el que se descarga del sitio |
+| `npm run cv:all` | El completo, Front-end y Back-end, en los dos idiomas, en `cv/`. El completo de cada idioma también va a `public/`, que es el que se descarga del sitio |
 | `npm run og` | La imagen para compartir, una por idioma (`public/og-es.<hash>.png` y `og-en.<hash>.png`), y `src/content/og-images.json` con sus nombres. El hash cambia con el contenido, así LinkedIn nunca reutiliza una copia vieja |
 | `npm run favicon` | `src/app/icon.svg` y `src/app/favicon.ico`, desde el pixel art |
 
@@ -102,7 +103,7 @@ el sitio y lo sube a GitHub Pages. No hay paso manual.
 
 Después de cada publicación, `.github/workflows/lighthouse.yml` mide el sitio ya
 publicado (rendimiento, accesibilidad, buenas prácticas y SEO) contra el
-presupuesto de `.github/lighthouse-budget.json`. Es una medición, no una
+presupuesto y el piso de accesibilidad de `.github/lighthouserc.json`. Es una medición, no una
 barrera: sirve para enterarse si un día empeora, en vez de descubrirlo cuando
 alguien avisa que carga lento.
 
@@ -120,8 +121,8 @@ alguien avisa que carga lento.
   una tabla indexada por lo que no cambia de idioma (la empresa, el nombre del
   proyecto). Un dato sin traducir no compila.
 - **Una sola raíz para los dos idiomas.** Cambiar de idioma no recarga la página.
-  El costo es que el `<html>` declara español también en `/en`; lo compensa el
-  contenedor de esa página, que declara inglés.
+  El costo es que el HTML de `/en` sale declarando español: se corrige en el
+  navegador y, sin JavaScript, lo compensa el contenedor, que declara inglés.
 - **Todo lo generado, sin dependencias nuevas.** Los PDF y la imagen los saca
   Chrome sin ventana; el favicon se arma a mano con `zlib`, que viene con Node.
 - **Datos estructurados (`schema.org/Person`)** en cada idioma: le dicen al
@@ -139,7 +140,7 @@ src/
     retro/          intro, selección de proyectos y pixel art
     sections/       inicio, experiencia, proyectos, stack, formación y contacto
 scripts/            generadores de CV, imagen para compartir, favicon y release
-cv/                 los seis CV generados (HTML y PDF)
+cv/                 los CV generados, con las variantes a mano (HTML y PDF)
 public/             CV del sitio, imágenes para compartir y carátulas de proyectos (projects/)
 ```
 

@@ -15,7 +15,7 @@ const es = {
     title: "Desarrollador Backend",
     subtitle: "Node.js · TypeScript · Arquitectura",
     tagline:
-      "Tres años de experiencia construyendo APIs y sistemas de datos en producción con Node.js y TypeScript, con foco en arquitectura e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas y llevé a producción un sistema de gestión administrativo-contable conectado a un CRM existente mediante una arquitectura dual-DB. En paralelo, líder técnico de 2winGs, una plataforma B2B que construyo de punta a punta: API, infraestructura y seguridad.",
+      "Tres años de experiencia construyendo APIs y sistemas de datos en producción con Node.js y TypeScript, con foco en arquitectura e integridad de datos. En Grupo DELSUD fui referente técnico de un equipo de 5 personas y llevé a producción un sistema de gestión administrativo-contable conectado a un CRM existente mediante una arquitectura dual-DB. En paralelo, líder técnico de Dovvy, una plataforma B2B que construyo de punta a punta: API, infraestructura y seguridad.",
   },
 
   experience: {
@@ -35,7 +35,7 @@ const es = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["TypeScript", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "BullMQ", "Cloudflare R2", "PM2", "React"],
       highlights: [
         "Diseñé la arquitectura y el orden de construcción del producto, del modelo de datos al contrato de la API, documentado en decisiones técnicas antes de escribir código.",
@@ -75,7 +75,7 @@ const en = {
     title: "Back-end Developer",
     subtitle: "Node.js · TypeScript · Architecture",
     tagline:
-      "Three years of experience building APIs and data systems in production with Node.js and TypeScript, focused on architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5 and took to production an administrative and accounting management system connected to an existing CRM through a dual-database architecture. In parallel, tech lead of 2winGs, a B2B platform I build end to end: API, infrastructure and security.",
+      "Three years of experience building APIs and data systems in production with Node.js and TypeScript, focused on architecture and data integrity. At Grupo DELSUD I was the technical reference for a team of 5 and took to production an administrative and accounting management system connected to an existing CRM through a dual-database architecture. In parallel, tech lead of Dovvy, a B2B platform I build end to end: API, infrastructure and security.",
   },
 
   experience: {
@@ -95,7 +95,7 @@ const en = {
       ],
     },
 
-    "2winGs International Group LLC": {
+    "Dovvy": {
       stack: ["TypeScript", "NestJS", "Fastify", "PostgreSQL", "Drizzle", "Redis", "BullMQ", "Cloudflare R2", "PM2", "React"],
       highlights: [
         "Designed the architecture and build order of the product, from the data model to the API contract, written down as technical decisions before any code.",
