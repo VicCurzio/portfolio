@@ -24,7 +24,7 @@ const en = {
       stack: ["Node.js", "TypeScript", "Express.js", "NestJS", "PostgreSQL", "MySQL", "Drizzle", "Sequelize", "Socket.io", "GitLab", "GitLab CI", "Amazon S3", "React", "Trello"],
       highlights: [
         "Designed the architecture of the Management System from scratch (20 modules: contracts, collections, cash flow, inflation indexing, reporting) over a dual-database architecture: the existing CRM (Sequelize, ~25 models) connected to the new system (Drizzle ORM), with automatic two-way data synchronisation.",
-        "Desarrollos Del Sud: took the platform for selling plots in instalments to production (CRM, Management System and public website), delivered in August 2026. Fifteen people across sales, administration and collections operate it today, over more than 200 contracts.",
+        "Desarrollos Del Sud: took the platform for selling plots in instalments to production (CRM, Management System and public website), delivered in August 2026.",
         "Currently on SGD, the group's internal management system: Node/PostgreSQL microservices, one per department, with real-time notifications over WebSocket.",
         "Built the workday time-tracking module end to end: 15 endpoints and an immutable append-only log on the backend, with role-based permissions and live updates over sockets.",
         "Closed out a system-wide audit across the microservice ecosystem, took the heaviest queries from 3 seconds down to 0.6 by indexing them, and moved uploads to a second storage provider behind a driver selected by a single environment variable.",

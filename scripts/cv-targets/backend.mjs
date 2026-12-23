@@ -22,7 +22,7 @@ const es = {
     "Grupo DELSUD": {
       stack: ["Node.js", "TypeScript", "Express.js", "MySQL", "PostgreSQL", "Sequelize", "Drizzle", "Socket.io", "GitLab", "GitLab CI", "Amazon S3", "React", "Trello"],
       highlights: [
-        "Desarrollos Del Sud: diseñé desde cero la arquitectura del Sistema de Gestión (20 módulos: contratos, cobranza, flujo de caja, IPC, reportes) y llevé la plataforma de venta de lotes en cuotas a producción en agosto de 2026. Hoy la operan 15 personas entre asesores, administración y cobranza, sobre más de 200 contratos.",
+        "Desarrollos Del Sud: diseñé desde cero la arquitectura del Sistema de Gestión (20 módulos: contratos, cobranza, flujo de caja, IPC, reportes) y llevé la plataforma de venta de lotes en cuotas a producción en agosto de 2026.",
         "Arquitectura dual-DB: conecté el CRM existente (Sequelize, ~25 modelos) con el nuevo Sistema de Gestión (Drizzle ORM), con sincronización bidireccional automática de datos.",
         "Resolví bugs críticos de integridad de datos, incluidas race conditions en la creación de registros concurrentes y en la sincronización entre sistemas.",
         "Control de acceso (RBAC): middlewares de verificación de token y autorización por rol, protegiendo los endpoints según el perfil de usuario.",
@@ -82,7 +82,7 @@ const en = {
     "Grupo DELSUD": {
       stack: ["Node.js", "TypeScript", "Express.js", "MySQL", "PostgreSQL", "Sequelize", "Drizzle", "Socket.io", "GitLab", "GitLab CI", "Amazon S3", "React", "Trello"],
       highlights: [
-        "Desarrollos Del Sud: designed the architecture of the Management System from scratch (20 modules: contracts, collections, cash flow, inflation indexing, reporting) and took the platform for selling plots in instalments to production in August 2026. Fifteen people across sales, administration and collections operate it today, over more than 200 contracts.",
+        "Desarrollos Del Sud: designed the architecture of the Management System from scratch (20 modules: contracts, collections, cash flow, inflation indexing, reporting) and took the platform for selling plots in instalments to production in August 2026.",
         "Dual-database architecture: connected the existing CRM (Sequelize, ~25 models) with the new Management System (Drizzle ORM), with automatic two-way data synchronisation.",
         "Fixed critical data-integrity bugs, including race conditions on concurrent record creation and on the synchronisation between systems.",
         "Access control (RBAC): token verification and role authorisation middlewares, protecting every endpoint according to the user profile.",

@@ -35,7 +35,7 @@ export const projectsText: Record<ProjectName, ProjectText> = {
     did: [
       "I joined in the first weeks of the project and took it to production, in August 2026.",
       "Development and evolution of the CRM in production: contacts, opportunities, developments, zones, sales reps and plot reservations.",
-      "Management System, technically finished in August 2026: sale contract, instalment plan indexed by inflation, collections, cash desk, receipts and reports. Fifteen people across sales, administration and collections operate it today, over more than 200 contracts.",
+      "Management System, technically finished in August 2026: sale contract, instalment plan indexed by inflation, collections, cash desk, receipts and reports.",
       "Public corporate site in Next.js with GSAP animations.",
       "Clean-up of the CRM legacy code so it could be reused in a new product: folder structure, environment variables, SQL queries (N+1 and selects without fields), unused dependencies, dead endpoints and components, files over 500 lines and API documentation.",
     ],

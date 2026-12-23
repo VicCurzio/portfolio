@@ -39,7 +39,7 @@ const es = {
       ],
       highlights: [
         "En el SGD, el sistema interno del grupo, construyo con React 19 una arquitectura de micro-frontends: un front shell que embebe por iframe los fronts de tareas y de solicitudes, cada uno con su repo, su build y su despliegue propios, comunicados por postMessage con validación de origen.",
-        "Desarrollos Del Sud: llevé a producción la plataforma de venta de lotes en cuotas (CRM, Sistema de Gestión y web institucional en Next.js), con entrega en agosto de 2026. Hoy la operan 15 personas entre asesores, administración y cobranza, sobre más de 200 contratos.",
+        "Desarrollos Del Sud: llevé a producción la plataforma de venta de lotes en cuotas (CRM, Sistema de Gestión y web institucional en Next.js), con entrega en agosto de 2026.",
         "Construí de punta a punta el Sistema de Gestión, con 20 módulos funcionales (contratos, cobranza, flujo de caja, IPC, reportes): las pantallas en React sobre Material UI y Sass, y la API que las alimenta.",
         "Interfaces contra APIs REST propias: al escribir los dos lados, definía el contrato de datos que la pantalla necesita en vez de acomodarme a uno ajeno.",
         "Fui referente técnico de un equipo de 5 personas (2 devs, UX, QA, PM): definí estándares de código y participé en las decisiones técnicas clave junto al tech lead.",
@@ -147,7 +147,7 @@ const en = {
       stack: ["React", "Next.js", "TypeScript", "Material UI", "Sass", "Node.js", "Express.js", "PostgreSQL", "MySQL", "Socket.io", "GitLab", "GitLab CI", "Trello"],
       highlights: [
         "On SGD, the group's internal system, I build with React 19 a micro-frontend architecture: a shell front end that embeds the tasks and requests front ends through iframes, each with its own repo, build and deployment, talking over postMessage with origin validation.",
-        "Desarrollos Del Sud: took the platform for selling plots in instalments to production (CRM, Management System and a public website in Next.js), delivered in August 2026. Fifteen people across sales, administration and collections operate it today, over more than 200 contracts.",
+        "Desarrollos Del Sud: took the platform for selling plots in instalments to production (CRM, Management System and a public website in Next.js), delivered in August 2026.",
         "Built the Management System end to end, with 20 functional modules (contracts, collections, cash flow, inflation indexing, reporting): the React screens on Material UI and Sass, and the API that feeds them.",
         "Interfaces against my own REST APIs: writing both sides, I defined the data contract the screen needed instead of adapting to someone else's.",
         "Was the technical reference for a team of 5 (2 devs, UX, QA, PM): set the code standards and took part in the key technical decisions together with the tech lead.",

@@ -44,7 +44,7 @@ const es = {
       highlights: [
         "Hoy desarrollo el SGD, el sistema de gestión interno del grupo: microservicios Node/PostgreSQL, uno por departamento, con solicitudes entre áreas y notificaciones en tiempo real por WebSocket.",
         "Integración entre sistemas: conecté el CRM existente (Sequelize, ~25 modelos) con el nuevo Sistema de Gestión (Drizzle ORM) en una arquitectura dual-DB, con sincronización bidireccional automática de los datos compartidos.",
-        "Diseñé desde cero el esquema y la API del Sistema de Gestión de Desarrollos Del Sud, con 20 módulos funcionales (contratos, cobranza, flujo de caja, actualización por IPC, reportes), y lo llevé a producción en agosto de 2026. Hoy lo operan 15 personas entre asesores, administración y cobranza, sobre más de 200 contratos.",
+        "Diseñé desde cero el esquema y la API del Sistema de Gestión de Desarrollos Del Sud, con 20 módulos funcionales (contratos, cobranza, flujo de caja, actualización por IPC, reportes), y lo llevé a producción en agosto de 2026.",
         "Resolución de incidentes: bugs críticos de integridad de datos, incluidas race conditions en la creación de registros concurrentes y en la sincronización entre los dos sistemas.",
         "Análisis técnico con las áreas de negocio: traduje los requerimientos de administración y cobranza a modelo de datos y endpoints, y fui referente técnico de un equipo de 5 personas (2 devs, UX, QA, PM) definiendo estándares de código junto al tech lead.",
         "Mantenimiento del código heredado del CRM: consultas SQL (N+1 y selects sin lista de campos), variables de entorno, dependencias sin uso y código muerto.",

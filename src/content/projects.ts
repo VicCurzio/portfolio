@@ -32,7 +32,7 @@ export const projects = [
     did: [
       "Me sumé en las primeras semanas del proyecto y lo llevé hasta la entrega en producción, en agosto de 2026.",
       "Desarrollo y evolución del CRM en producción: contactos, oportunidades, loteos, zonas, asesores y reserva de lotes.",
-      "Sistema de Gestión, terminado técnicamente en agosto de 2026: boleto de compraventa, plan de cuotas con ajuste por IPC, cobranza, caja, comprobantes y reportes. Hoy lo operan 15 personas entre asesores, administración y cobranza, sobre más de 200 contratos.",
+      "Sistema de Gestión, terminado técnicamente en agosto de 2026: boleto de compraventa, plan de cuotas con ajuste por IPC, cobranza, caja, comprobantes y reportes.",
       "Web institucional pública en Next.js con animaciones GSAP.",
       "Saneamiento del código heredado del CRM para poder reutilizarlo en un producto nuevo: estructura de carpetas, variables de entorno, consultas SQL (N+1 y selects sin campos), dependencias sin uso, endpoints y componentes muertos, archivos de más de 500 líneas y documentación de API.",
     ],
