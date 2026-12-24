@@ -27,6 +27,12 @@
   font-family: var(--term-stack);
 }
 
+/* El lugar de la barra fija, para los saltos a un ancla y para el foco que llega
+   con Tab. Se suma al `scroll-margin-top` del destino: no repetirlo ahi. */
+html {
+  scroll-padding-top: 6rem;
+}
+
 html {
   background: var(--background);
 }
