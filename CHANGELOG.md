@@ -10,6 +10,13 @@ cuenta de qué se tocó y cuándo. Se cierra una versión con `npm run release`.
 
 ## [Sin publicar]
 
+### Arreglado
+
+- Al elegir un proyecto en la grilla con el teclado, el foco va a su tarjeta. Antes quedaba en la grilla.
+- Un lector de pantalla ya no lee un proyecto nuevo cada vez que el mouse pasa por la grilla.
+- Los botones de tema e idioma se pueden apretar por voz diciendo lo que muestran.
+- La barra de arriba ya no tapa lo que recibe el foco con Tab.
+- Más contraste en las ayudas y en los bordes de los botones de la barra, y nombres más grandes en la grilla del celular.
 
 ## [1.2.0] - 2026-12-23
 

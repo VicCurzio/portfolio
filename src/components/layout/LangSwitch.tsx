@@ -37,11 +37,16 @@ export function LangSwitch({ href, hrefLang, text, label }: LangSwitchProps) {
       // del que escribe (en/__next.en/__PAGE__.txt), y en GitHub Pages eso deja
       // un 404 en la consola de cada visita. Al hacer click navega igual.
       prefetch={false}
-      aria-label={label}
       className="r-btn r-btn--sm r-btn--lang"
       onClick={keepSection}
     >
+      {/* Sin aria-label: pisaba el texto que se ve. La frase larga va oculta y
+          marcada en el idioma en el que esta escrita, que es el de destino. */}
       {text}
+      <span className="sr-only" lang={hrefLang}>
+        {" "}
+        {label}
+      </span>
     </Link>
   );
 }

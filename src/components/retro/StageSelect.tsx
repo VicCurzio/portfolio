@@ -59,6 +59,10 @@ function scrollTo(id: string) {
   // cierra solo, porque comparten el atributo name.
   if (el instanceof HTMLDetailsElement) el.open = true;
   el.scrollIntoView({ behavior, block: "start" });
+  // El foco acompana al destino: si queda en la grilla, la tecla siguiente mueve
+  // el cursor de una pantalla que ya se dejo atras. preventScroll porque el
+  // scroll suave ya esta en marcha.
+  el.querySelector("summary")?.focus({ preventScroll: true });
   el.classList.add("stage-hit");
   window.setTimeout(() => el.classList.remove("stage-hit"), 1400);
 }
@@ -140,6 +144,10 @@ export function StageSelect({ items, text, center: portrait }: StageSelectProps)
   });
 
   const [cursor, setCursor] = useState(0);
+  // Lo que se anuncia a un lector de pantalla no sigue al cursor: el mouse lo
+  // mueve con cada hover y reescribiria el mensaje a cada paso. Solo cuenta la
+  // celda que recibio el foco.
+  const [spoken, setSpoken] = useState(0);
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
 
   // Las flechas mueven el cursor y dan la vuelta al llegar al borde, como en la
@@ -165,6 +173,10 @@ export function StageSelect({ items, text, center: portrait }: StageSelectProps)
   const meta = active ? `${active.kindLabel} - ${active.period}` : "";
   const message = active ? active.summary : portrait.role;
   const typing = useTypewriter(message, reduced);
+  const spokenProject = cells[spoken]?.project ?? null;
+  const spokenText = spokenProject
+    ? `${spokenProject.name}. ${spokenProject.kindLabel} - ${spokenProject.period}. ${spokenProject.summary}`
+    : `${portrait.name}. ${portrait.role}`;
 
   // La cara del centro mira hacia la celda donde esta el cursor: la posicion en
   // la grilla es directamente la direccion de la mirada.
@@ -209,7 +221,10 @@ export function StageSelect({ items, text, center: portrait }: StageSelectProps)
               }}
               className={`stage__cell${selected ? " is-active" : ""}`}
               tabIndex={selected ? 0 : -1}
-              onFocus={() => setCursor(slot)}
+              onFocus={() => {
+                setCursor(slot);
+                setSpoken(slot);
+              }}
               onMouseEnter={() => setCursor(slot)}
               onClick={(event) => {
                 if (!project) return;
@@ -239,7 +254,7 @@ export function StageSelect({ items, text, center: portrait }: StageSelectProps)
           cuadro va oculto para la tecnologia asistiva y el texto entero va
           aparte, en una region que se anuncia sola. */}
       <p className="stage__sr" aria-live="polite">
-        {meta ? `${speaker}. ${meta}. ${message}` : `${speaker}. ${message}`}
+        {spokenText}
       </p>
 
       <div className="stage__dialog" aria-hidden="true">

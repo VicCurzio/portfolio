@@ -29,9 +29,11 @@ export function ThemeToggle({ light, dark, label }: ThemeToggleProps) {
       type="button"
       className="intro-replay"
       onClick={() => applyTheme(theme === "dark" ? "light" : "dark")}
-      aria-label={label}
     >
+      {/* Sin aria-label: pisaba el texto que se ve, y quien usa control por voz
+          dice lo que lee en el boton. La explicacion va oculta y despues. */}
       {theme === "dark" ? light : dark}
+      <span className="sr-only"> {label}</span>
     </button>
   );
 }
